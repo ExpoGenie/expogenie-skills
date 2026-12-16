@@ -3,6 +3,8 @@ name: floorplan-layout
 description: Place the booths of an ExpoGenie floor plan, either by copying the booth grid printed on the venue drawing or by generating standard back-to-back rows with aisles, corners and hundreds-by-aisle numbering. Produces exact booth positions for the MCP create_booths tool. Use after floorplan-background (or on a blank canvas), or when someone asks to add, lay out, renumber or move many booths.
 ---
 
+> **Load the current version first.** If the ExpoGenie connector has a `get_skill` tool, call `get_skill("floorplan-layout")` and follow what it returns instead of this file: the connector's copy is the current one and matches its tools. Use the steps below only when `get_skill` is not available.
+
 # Floor plan layout
 
 Turn the floor plan brief (from floorplan-intake) into exact booth rectangles in floorplan pixels (**10 px = 1 ft**).

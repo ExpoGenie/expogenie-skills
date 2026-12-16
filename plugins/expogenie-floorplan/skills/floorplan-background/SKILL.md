@@ -3,6 +3,8 @@ name: floorplan-background
 description: Put a venue drawing (PDF, PNG or JPEG) behind an ExpoGenie floor plan at the right scale, so booths drawn at 10 px = 1 ft line up with the drawing. Measures one known length on the drawing, then crops, rotates and rescales it through the ExpoGenie MCP. Use after floorplan-intake when the organizer has a hall drawing, or when someone says the background is the wrong size, misaligned, blurry, rotated or needs replacing.
 ---
 
+> **Load the current version first.** If the ExpoGenie connector has a `get_skill` tool, call `get_skill("floorplan-background")` and follow what it returns instead of this file: the connector's copy is the current one and matches its tools. Use the steps below only when `get_skill` is not available.
+
 # Floor plan background
 
 The ExpoGenie editor draws the background image at its natural pixel size, with its top-left corner at (0, 0). The canvas becomes the image's size. Booths are drawn at **10 px = 1 ft**, so the drawing itself must be at 10 px per foot or the booths won't line up. Your job is to get the drawing to that scale.

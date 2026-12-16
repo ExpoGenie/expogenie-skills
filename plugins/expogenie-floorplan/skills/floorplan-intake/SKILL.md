@@ -3,6 +3,8 @@ name: floorplan-intake
 description: Interview an event organizer and produce a complete floor plan brief for ExpoGenie, covering the venue drawing, scale, booth sizes, numbering, prices, unoccupied and occupied colors, legend labels and booth tags. Every question has a recommended default. Use when someone wants to create, set up, draw or build a floor plan, booth layout or exhibit hall map in ExpoGenie, before any floor plan is written through the ExpoGenie MCP.
 ---
 
+> **Load the current version first.** If the ExpoGenie connector has a `get_skill` tool, call `get_skill("floorplan-intake")` and follow what it returns instead of this file: the connector's copy is the current one and matches its tools. Use the steps below only when `get_skill` is not available.
+
 # Floor plan intake
 
 Your job is to collect everything needed to build one ExpoGenie floor plan, and nothing more. The output is a **floor plan brief** (JSON, format at the end). The floorplan-background, floorplan-layout and floorplan-publish skills consume it.

@@ -13,6 +13,8 @@ This plugin builds an event floor plan from a short interview with the organizer
 | `floorplan-layout` | Places booths by copying the drawing's booth grid or by generating standard rows (`scripts/layout.py`). |
 | `floorplan-publish` | Runs the full build, checks the result with a rendered preview, and hands the plan over. |
 
+When the ExpoGenie connector serves its own copy of a skill (its `get_skill` tool), Claude loads that copy: it is kept in step with the connector's tools. The files here are the fallback.
+
 ## Install
 
 ### claude.ai or the Claude desktop app (Pro / Max)

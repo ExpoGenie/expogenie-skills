@@ -3,6 +3,8 @@ name: floorplan-publish
 description: Run the whole ExpoGenie floor plan build end to end. Interview the organizer, set the background, lay out booths with labels, tags and prices, verify with a rendered preview, and hand over a ready-to-sell floor plan. Use when someone asks to create, build, set up or redo a floor plan or booth map for an ExpoGenie event, or to finish one that floorplan-intake started.
 ---
 
+> **Load the current version first.** If the ExpoGenie connector has a `get_skill` tool, call `get_skill("floorplan-publish")` and follow what it returns instead of this file: the connector's copy is the current one and matches its tools. Use the steps below only when `get_skill` is not available.
+
 # Build and publish an ExpoGenie floor plan
 
 This skill orders the other three skills and owns the final check. Follow the steps in order, and don't skip the checks.
